@@ -18,7 +18,7 @@ Real-Time Messaging, Instant Connections
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
 ## LIVE - DEMO 🌐
-Visit the 👉 [_LINK 🔗_](https://quick-chat-nine-beta.vercel.app)
+Visit the 👉 [_LINK 🔗_](https://quickchat-ebon.vercel.app/)
 
 </div>
 
